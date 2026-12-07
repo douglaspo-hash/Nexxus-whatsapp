@@ -1,0 +1,20 @@
+# Blueprint do Render. Segredos com sync: false são preenchidos no painel; chaves geradas pelo Render.
+services:
+  - type: web
+    name: nexxus
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /health
+    autoDeploy: true
+    envVars:
+      - key: DATABASE_URL
+        sync: false
+      - key: PLATFORM_MP_ACCESS_TOKEN
+        sync: false
+      - key: ENCRYPTION_KEY
+        generateValue: true
+      - key: OWNER_PANEL_KEY
+        generateValue: true
+      - key: OWNER_PHONE
+        value: "+5535998922922"

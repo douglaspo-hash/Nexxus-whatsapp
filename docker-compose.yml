@@ -1,0 +1,26 @@
+# SÓ PARA DESENVOLVIMENTO LOCAL. Em produção o banco é o Neon e o app roda no Render.
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: nexxus
+      POSTGRES_PASSWORD: nexxus-dev
+      POSTGRES_DB: nexxus
+    ports: ["5432:5432"]
+    volumes: [pgdata:/var/lib/postgresql/data]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U nexxus -d nexxus"]
+      interval: 5s
+      retries: 10
+  app:
+    build: .
+    depends_on:
+      db: { condition: service_healthy }
+    ports: ["3000:3000"]
+    env_file: .env
+    environment:
+      DATABASE_URL: postgres://nexxus:nexxus-dev@db:5432/nexxus
+      PUBLIC_URL: http://localhost:3000
+      PORT: "3000"
+volumes:
+  pgdata:

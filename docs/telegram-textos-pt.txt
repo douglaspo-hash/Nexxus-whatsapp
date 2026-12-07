@@ -1,0 +1,919 @@
+✅ <b>Loja Verificada NEXUS</b> · compra segura
+⚡ <b>Pix automático (Mercado Pago)</b>
+O dinheiro cai direto na SUA conta e a entrega sai sozinha.
+<b>Como pegar o token (3 min):</b>
+1️⃣ No app do Mercado Pago, cadastre uma <b>chave Pix</b> (Seu perfil → Pix → Minhas chaves)
+2️⃣ No navegador entre em <b>mercadopago.com.br/developers/panel/app</b> com a mesma conta
+3️⃣ <b>Criar aplicação</b> → nome qualquer → “Pagamentos online” → “Checkout Transparente” → Criar
+4️⃣ No menu da aplicação: <b>Credenciais de produção</b> → preencha ramo e site (pode ser o link do seu bot) → Ativar
+5️⃣ Copie o <b>Access Token</b> (começa com APP_USR-)
+👑 NEXUS · Sua loja no Pix 24h
+⚡ Pix caiu, cliente recebe na hora. Crie sua loja em 2 min, teste GRÁTIS e cupom DIVULGA30 com 30% OFF.
+Muitas tentativas. Aguarde 15 minutos.
+Senha de administrador incorreta.
+Crie uma senha com pelo menos 6 caracteres.
+Token do bot inválido.
+O Telegram recusou o token do bot.
+O Mercado Pago recusou o access token.
+Preço inválido.
+Falha no webhook: 
+🏠 Menu principal
+🏪 Minha loja
+💎 Planos
+🤝 Indique e ganhe
+🤖 Sua loja no Telegram vendendo sozinha, 24 horas por dia.
+✅ O cliente escolhe o produto e paga no Pix
+✅ O dinheiro cai direto no SEU Mercado Pago
+✅ Entrega automática na hora
+✅ Estoque, cupons, saldo, relatórios e aviso de cada venda
+A partir de {}/mês, sem fidelidade.
+Toque em INICIAR e crie sua loja em 2 minutos 🚀
+Crie sua loja Pix no Telegram: pagamento automático, entrega na hora e estoque. {}/mês.
+🛠 Estamos em manutenção rapidinho para melhorias. Volte em alguns minutos!
+🏷 Digite o código do cupom:
+🤝 <b>Novo Parceiro NEXUS</b>
+🤝 <b>Você agora é Parceiro NEXUS!</b>
+Seu bot vai divulgar o grupo e a plataforma nos seus grupos, no máximo <b>2x por dia</b>, sempre longe da propaganda da sua loja.
+🎁 Cada loja criada pelo seu link te dá <b>+{} dias grátis</b>.
+Pode desligar quando quiser em 🏪 Minha loja.
+👍 Tudo certo, nada será divulgado nos seus grupos além da sua loja.
+Se mudar de ideia, é só ir em 🏪 Minha loja.
+📢 Divulgar minha loja no NEXUS
+🖥 <b>Central da Loja</b>
+Controle tudo da sua loja pelo navegador.
+🔒 Link pessoal de acesso único (vale 20 min). Não compartilhe.
+🖥 Abrir Central da Loja
+🔄 Mande aqui o token do novo bot (pegue no @BotFather).
+⭐ Quantas estrelas você dá pra plataforma?
+Só quem tem loja pode avaliar a plataforma 🙂
+Você já avaliou. Obrigado! 💚
+{} Obrigado! Quer deixar um comentário? Escreva aqui (ou /pular).
+😕 O teste grátis é só uma vez por pessoa. Escolha um plano pra continuar 👇
+💎 Ver planos
+Teste grátis
+✅ Esse pagamento já foi processado.
+⏳ Ainda não caiu. Assim que o banco confirmar, eu libero sozinho (normalmente segundos).
+Já existe um administrador.
+👑 Você é o administrador da plataforma.
+👑 Abrir painel admin
+{} Avaliação da plataforma: {}{}
+💚 Valeu pela avaliação!
+⌛ Esse cupom relâmpago já expirou. Fique de olho no grupo NEXUS pro próximo!
+❌ Cupom inválido ou esgotado.
+⬅️ Voltar
+📨 Aviso na fila para {} pessoas. Sai em até alguns minutos.
+🎁 Testar grátis por {} dia(s)
+🔁 Renovar / mudar plano
+🚀 Criar minha loja
+❓ Como funciona
+⭐ Avaliar a plataforma
+💬 Suporte
+👑 Painel admin
+Loja Pix Automática
+🎁 Teste grátis por {} dia(s), sem pagar nada.
+Sua loja no Telegram vendendo sozinha <b>24 horas por dia</b>:
+💸 Pix automático, direto no <b>seu</b> Mercado Pago
+⚡ Entrega na hora: contas, códigos, links, arquivos
+📦 Estoque, categorias e fotos
+🏷 Cupons de desconto e 💰 saldo pros clientes
+📊 Relatórios + painel web
+🔔 Aviso de cada venda no seu celular
+A partir de <b>{}/mês</b>. Sem fidelidade.{}
+💎 <b>Escolha seu plano</b>
+Todos têm tudo liberado. A loja pausa sozinha se não renovar e volta na hora quando renova, com tudo salvo.
+<s>{}</s> <b>{}</b> (cupom {} −{}%)
+💎 <b>Plano {}</b>
+{} dias de loja ativa
+Valor: {}
+💸 Pagar {} no Pix
+🏷 Tenho cupom
+Plano {} ({} dias)
+⚙️ As assinaturas abrem em instantes. Tenta de novo daqui a pouco!
+🧪 Modo teste (só o admin vê).
+✅ Simular pagamento
+⛔ Você tem muitos Pix em aberto. Aguarde 15 minutos.
+😕 Não consegui gerar o Pix agora. Tenta de novo em 1 minuto.
+💸 <b>Pix de {}</b> · {}
+Vale 30 minutos. Assim que pagar, eu libero sozinho ⚡
+📋 <b>Pix copia e cola</b> (toque pra copiar):
+🔄 Já paguei
+Minha Loja
+Escolha um produto abaixo. Pagamento por Pix e entrega automática na hora ⚡
+🎁 Alguém que você indicou assinou! Você ganhou <b>+{} dias</b>. Sua loja vale até {}.
+🎁 Alguém que você indicou assinou! Crie sua loja e cada nova indicação te dá +7 dias grátis.
+✅ <b>Pagamento aprovado!</b>
+Sua loja @{} vale até <b>{}</b>. Boas vendas! 🚀
+🎁 <b>Teste grátis liberado!</b>
+{} Sua loja vale até {}.
+<b>Último passo: criar o seu bot</b> (1 minuto)
+1️⃣ Abra o @BotFather
+2️⃣ Mande /newbot
+3️⃣ Dê um nome (ex: <i>Loja do João</i>)
+4️⃣ Dê um username terminando em <b>bot</b> (ex: <i>lojadojoao_bot</i>)
+5️⃣ Copie o token que ele mandar e <b>cole aqui</b> 👇
+🎁 <b>Teste grátis iniciado</b>
+💰 <b>Assinatura {}</b>
+Primeiro escolha um plano pra criar sua loja 🙂
+❌ Esse é o token da plataforma. Crie um bot NOVO no @BotFather.
+❌ Esse bot já está ligado a outra loja.
+❌ Token inválido. Confira no @BotFather e mande de novo.
+😕 Não consegui ligar seu bot agora. Tenta de novo em 1 minuto.
+🛒 Ver produtos
+🧾 Minhas compras
+💰 Meu saldo
+🧰 Painel do dono
+🛒 Ver a loja como cliente
+🛍 Loja
+🎉 <b>Sua loja está no ar:</b> @{}
+Cadastre produtos, estoque e ligue o Pix pela <b>Central da Loja</b> (navegador) ou mandando <b>/painel</b> no seu bot.
+🔒 Apaguei seu token deste chat por segurança.
+🛒 Abrir minha loja
+⏳ Falta conectar seu bot (cole o token do @BotFather aqui)
+✅ Ativa
+🚫 Bloqueada
+⛔ Pausada (assinatura vencida)
+🔁 Renovar
+🖥 Central da Loja (painel web)
+🤝 Parceiro NEXUS: ligado
+🤝 Ser Parceiro NEXUS
+📢 Divulgação NEXUS até {}
+🔄 Trocar bot
+⬅️ Menu
+⚡ automático (Mercado Pago)
+🔑 por chave (aprovação manual)
+⚠️ não configurado (use /painel no seu bot)
+Bot: {}
+Status: {}
+Vence em: <b>{}</b> ({} dias)
+Pix: {}
+Vendas: {} · {}
+❓ <b>Como funciona</b>
+1️⃣ Teste grátis por 1 dia ou escolha um plano (libera na hora)
+2️⃣ Crie seu bot no @BotFather e cole o token aqui
+3️⃣ Abra a 🖥 Central da Loja (ou /painel no seu bot) e cadastre produtos, fotos e estoque
+4️⃣ Escolha como receber: ⚡ Pix automático (token do Mercado Pago) ou 🔑 Pix na sua chave, aprovando com 1 toque
+5️⃣ Divulgue o link do bot e coloque ele nos seus grupos e canais
+<b>Tudo incluso:</b>
+⚡ Entrega automática 24h · 🛍 vitrine em app com busca, categorias e carrinho · 🏷 cupons · 💰 saldo e cashback · ❤️ favoritos · 🧾 histórico
+⭐ avaliações publicadas nos grupos · 📣 propaganda automática · 📢 mensagem pra todos os clientes
+📊 relatórios, resumo diário e alerta de estoque · ⏰ lembrete de Pix · 🔒 antifraude e tokens criptografados
+<b>O que dá pra vender:</b> gift cards, códigos, contas, cursos, e-books, links de acesso, serviços digitais.
+🚫 Proibido conteúdo ilegal, pirataria ou golpe: a loja é bloqueada.
+Alguém
+🎉 <b>{}</b> entrou no NEXUS pelo seu link!
+🎟 Você já tem <b>{} chance{}</b> no sorteio deste domingo. Continue convidando!
+🤝 <b>Indique e ganhe</b>
+Cada pessoa que assinar pelo seu link te dá <b>+{} dias grátis</b> na sua loja.
+Seu link:
+Pessoas que entraram: {}
+Assinaram: {}
+👥 Convidar amigos pro grupo NEXUS
+Entra no NEXUS: grupo de vendas no Pix com cupons relâmpago e sorteio toda semana 🔥
+📤 Compartilhar
+Crie sua loja no Telegram com Pix automático e entrega na hora 🚀
+⚠️ sem Mercado Pago
+👑 <b>Painel da plataforma</b>
+🛒 Clientes nas lojas: <b>{}</b> · 🟢 <b>{}</b> online
+💰 Hoje: <b>{}</b> ({})
+📅 Este mês: <b>{}</b> ({})
+🏦 Total: {} ({})
+🏪 Lojas ativas: <b>{}</b> de {}
+👥 Usuários no bot: {}
+🛒 Vendido pelas lojas: {}
+🏪 Lojas
+🧾 Últimos pagamentos
+📢 Aviso p/ lojistas
+📢 Aviso p/ todos
+💎 Planos e cupons
+🔄 Atualizar
+sem bot
+{} <code>{}</code> {} · {} · até {}
+Nenhuma loja ainda.
+🏪 <b>Lojas</b>
+<i>Comandos:</i>
+/liberar ID dias · dar dias
+⬅️ Painel
+🧾 <b>Últimos pagamentos</b>
+Nenhum ainda.
+TODOS os usuários do bot
+todos os lojistas
+✍️ Escreva o aviso para {}:
+💎 <b>Planos</b>
+(oculto)
+{}. {} · {} dias · {} {}
+🏷 <b>Cupons</b>
+{} −{}% · usos {}{}
+Use: /liberar ID_LOJA|ID_USUARIO dias
+✅ Loja de cortesia criada para {} ({} dias).
+🎁 Sua loja ganhou <b>{} dias</b>! Vale até {}.
+✅ {} liberada até {}.
+Loja não encontrada.
+✅ Feito.
+Use: /preco ID_PLANO 9,90
+✅ Plano {} agora custa {}.
+Use: /cupom CODIGO 50 [max_usos]
+✅ Cupom {} −{}% criado.
+✅ Removido.
+✅ Suporte atualizado.
+🔔 <b>Pix manual para conferir</b>
+Confira no app do seu banco se caiu <b>{}</b> e aprove. A entrega sai na hora.
+✅ Aprovar e entregar
+❌ Recusar
+Pedido não encontrado.
+✅ Aprovado e entregue: 
+❌ O vendedor não encontrou seu Pix de <b>{}</b> ({}). Se você pagou, fale com o suporte e mande o comprovante.
+❌ Recusado.
+🔑 Pix direto para o vendedor. Depois de pagar, toque em <b>✅ Já paguei</b> que ele confere e libera.
+✅ Já paguei
+Vale 30 minutos. Assim que pagar, eu libero aqui sozinho ⚡
+🛒 Crie sua loja automática no Telegram em 2 minutos.
+⚡ Pix automático (Mercado Pago) ou Pix na sua chave com aprovação manual: o dinheiro cai direto na sua conta
+📦 Entrega automática 24h de contas, códigos, gift cards, cursos e links
+🛍 Vitrine em app com carrinho, cupons, saldo, cashback e favoritos
+🖥 Central da Loja no navegador
+📣 Propaganda automática em grupos e canais
+⭐ Avaliações dos clientes
+🔒 Antifraude e criptografia
+🎁 Teste grátis de 1 dia
+🛒 Sua loja automática no Telegram: Pix, entrega 24h, vitrine, cupons, avaliações e painel web. Teste grátis!
+🛒 Loja automática com entrega na hora, 24h por dia.
+⚡ Pagamento por Pix (QR ou copia e cola)
+📦 Recebe o produto aqui no chat assim que o Pix é confirmado
+🛍 Toque em “🛍 Loja” pra abrir a vitrine com busca, categorias, carrinho e cupons
+💰 Saldo e cashback pra comprar com 1 toque
+❤️ Favoritos · 🧾 Histórico de compras · ⭐ Avaliações
+💬 Suporte direto com o vendedor
+Toque em INICIAR pra ver os produtos ⚡
+🛒 Pix e entrega automática 24h. Vitrine, carrinho, cupons, saldo e cashback. Toque em INICIAR ⚡
+há {} min
+há {}h
+há {} dia(s)
+✅ {} comprou <b>{}</b> · {}
+🔥 <b>Últimas compras na {}</b>
+📦 {}+ entregas automáticas · ⚡ Pix na hora, 24h
+ · {} vendidos
+🔥 Últimas unidades!
+🏆 <b>Mais vendido da {}</b>
+⚡ Pagou no Pix, recebe na hora no privado.
+⭐ <b>Quem comprou na {} aprova</b>
+{} <b>{}</b> de {} avaliações
+🎁 {}% de cashback em toda compra
+🏷 Cupom <b>{}</b>: {}% OFF
+⚡ <b>Compra em 10 segundos</b>
+1️⃣ Abra o bot e toque em 🛍 Loja
+2️⃣ Escolha o produto e pague no Pix
+3️⃣ Receba na hora, no seu privado
+💰 Coloque saldo e compre com 1 toque{}{}
+🔒 Entrega automática 24h, até de madrugada
+ · 🎁 {} dia(s) grátis
+💎 A partir de <b>{}/mês</b>{}
+🧾 <b>{}</b> vendas entregues nos últimos 30 dias
+💸 <b>{}</b> direto na conta dos lojistas
+🏪 Lojas recentes: {}
+📈 <b>Lojas vendendo sozinhas no Telegram</b>
+A sua pode ser a próxima. Cria em 2 minutos.
+🚀 <b>Sua loja no Telegram em 3 passos</b>
+1️⃣ Crie um bot no @BotFather (1 min)
+2️⃣ Cole o token aqui e cadastre seus produtos
+3️⃣ Ligue o Pix e divulgue o link
+Pronto: o cliente paga, o bot entrega e o dinheiro cai na sua conta, até enquanto você dorme 😴
+💸 <b>Receba do jeito que preferir</b>
+⚡ <b>Automático</b>: conecte o Mercado Pago e o bot confirma e entrega sozinho
+🔑 <b>Na sua chave Pix</b>: CPF, e-mail ou celular; você confere e aprova com 1 toque
+Nos dois, o dinheiro vai direto pra SUA conta. Sem taxa por venda da plataforma.
+🧰 <b>Tudo que vem na sua loja</b>
+📦 Estoque com entrega automática · 🛒 vitrine em app com carrinho
+🏷 Cupons · 💰 saldo e cashback · ⭐ avaliações
+📣 Propaganda automática e prova social nos grupos
+🖥 Central da Loja no navegador · 📊 relatórios
+⭐ <b>O que os lojistas dizem</b>
+🛍 <b>Nova compra!</b>
+✅ {} acabou de comprar <b>{}</b>
+⚡ Pagou no Pix e recebeu na hora no privado.
+🛍 Quero também
+👥 <b>{}</b> usuários · 🟢 <b>{}</b> online agora
+👥 {} usuários · 🟢 {} online agora | {}
+👥 {} usuários · 🟢 {} online agora
+bloqueada pelo administrador
+assinatura vencida
+Renove em @{} e ela volta na hora, com tudo salvo.
+⛔ <b>Sua loja está pausada</b> ({}).
+🛠 Loja temporariamente indisponível. Volte mais tarde!
+📦 Estoque
+📝 Texto fixo
+🔗 Link
+📎 Arquivo
+🛍 Abrir vitrine completa (app)
+💰 Saldo {}
+Nenhum produto à venda ainda. Volte em breve!
+Você já avaliou essa compra. Obrigado! 💚
+Obrigado! Quer contar como foi? Escreva um comentário (ou /pular).
+💰 Digite o valor da recarga (ex: 25):
+✅ Esse pagamento já foi entregue. Veja em 🧾 Minhas compras.
+⏳ Ainda não caiu. Assim que o banco confirmar, eu entrego aqui sozinho (normalmente segundos).
+✅ Esse pagamento já foi aprovado. Veja em 🧾 Minhas compras.
+❌ Esse pedido foi 
+⏳ <b>Avisei o vendedor!</b> Assim que ele confirmar o Pix, eu entrego aqui na hora.
+📎 Se quiser agilizar, mande a <b>foto do comprovante</b> aqui.
+{} un.
+💰 Pagar com saldo ({})
+🏷 Cupom {} (−{}%)
+🏷 Cupom: −{}%
+🧮 Total: <b>{}</b>
+Disponível
+Em estoque: {}
+❌ Esgotado
+{}💵 Preço: <b>{}</b>{}{}
+⚡ Entrega automática após o pagamento
+😕 Esgotado.
+😕 Só temos {} em estoque.
+❌ Saldo insuficiente.
+⚙️ Os pagamentos desta loja estão sendo configurados. Volte em instantes!
+🧪 <b>Modo teste</b> (só você, o dono, vê isso).
+Ligue o Pix em /painel → ⚙️ Configurações (Mercado Pago automático ou chave Pix manual).
+⛔ Você tem muitos Pix em aberto. Pague um deles ou aguarde 15 minutos.
+🔗 Abrir 
+Arquivo enviado logo abaixo 👇
+Guardei tudo em 🧾 Minhas compras. Obrigado pela compra! 💚{}
+🛒 Continuar comprando
+⚠️ Pagamento recebido, mas faltou estoque para {} unidade(s). O vendedor já foi avisado e vai te entregar manualmente.
+💬 Falar com o vendedor
+<b>Entregue ao cliente:</b>
+ · cupom 
+📦 Estoque restante: 
+🚨 FALTOU {} un. Entregue manualmente!
+⚠️ <b>Não consegui mandar no privado do cliente</b> (ele bloqueou ou nunca iniciou o bot). Os itens estão abaixo; entregue manualmente.
+💰 <b>Nova venda!</b>
+💵 <b>{}</b> · via {}{}
+👤 <a href="tg://user?id={}">{}</a> · ID <code>{}</code>
+✅ <b>Recarga aprovada!</b> +{}
+💰 Saldo atual: <b>{}</b>
+💰 Recarga de saldo: {} · {}
+🧾 Você ainda não comprou nada aqui.
+🧾 <b>Suas últimas compras</b>
+Toque pra ver o que foi entregue:
+Outro valor
+💰 <b>Seu saldo: {}</b>
+Coloque saldo uma vez no Pix e compre na hora, com um toque, sem gerar Pix toda vez.
+Valor inválido.
+Recarga de saldo
+🧪 Modo teste.
+✅ Simular recarga
+😕 Não consegui gerar o Pix agora.
+💰 <b>Recarga de {}</b>
+❌ Cancelar
+✅ Cupom <b>{}</b> aplicado: −{}%
+Esse pedido já foi resolvido 🙂
+📎 <b>Comprovante</b> de {} · {}
+📎 Comprovante enviado ao vendedor. Já já sai sua entrega!
+💵 Qual o <b>preço</b>? (ex: 19,90)
+Preço inválido. Ex: 19,90
+📝 Mande uma <b>descrição</b> (ou /pular):
+📦 <b>Como esse produto é entregue?</b>
+📦 <b>Estoque</b>: cada venda entrega 1 item diferente (contas, códigos, gift cards)
+🔗 <b>Link</b>: todo comprador recebe um link com botão (Drive, grupo VIP, curso)
+📎 <b>Arquivo</b>: PDF, ZIP, vídeo, áudio ou foto enviado pelo bot
+📝 <b>Texto fixo</b>: o mesmo texto pra todos (instruções, chave, acesso)
+🔗 Mande um link válido, começando com https://
+📎 Mande o arquivo (PDF, ZIP, vídeo, áudio ou foto).
+✅ <b>{}</b> unidade(s) adicionada(s). (Apaguei sua mensagem por segurança.)
+📎 Mande o arquivo novo.
+📸 Mande uma FOTO (não arquivo).
+✅ Foto salva.
+Formato: CODIGO PORCENTAGEM [limite]
+Ex: <code>BEMVINDO 10 50</code>
+📨 Divulgação na fila para <b>{}</b> clientes. Sai aos poucos em alguns minutos (pra não travar no Telegram).
+❌ Não reconheci essa chave. Mande CPF, CNPJ, e-mail, celular com +55 ou a chave aleatória.
+✅ <b>Chave Pix {} salva:</b> <code>{}</code>
+Agora cada venda gera um Pix copia e cola com valor certo pra sua chave. Quando o cliente tocar em “Já paguei”, chega aqui um botão ✅ Aprovar.
+💡 Nome e cidade do recebedor dá pra ajustar na Central da Loja.
+❌ O Mercado Pago recusou. Use o <b>Access Token de PRODUÇÃO</b> (começa com APP_USR-).
+✅ <b>Pix real ligado!</b> O dinheiro das vendas cai direto no seu Mercado Pago. 🔒 Apaguei seu token do chat.
+🖼 Mande uma FOTO (não arquivo).
+✅ Banner salvo.
+✅ Rodapé salvo.
+✅ Foto do perfil atualizada!
+😕 O Telegram não aceitou essa foto: 
+⬅️ Configurações
+🚫 Cliente bloqueado.
+✅ Cliente desbloqueado.
+❌ Cliente não encontrado.
+⬅️ Clientes
+✅ Saldo ajustado.
+Agora adicione o estoque 👇
+✅ Produto <b>{}</b> criado!{}
+📥 Mande os itens do estoque, <b>um por linha</b>. Cada linha é entregue para um comprador.
+<code>login: a@a.com | senha: 123
+login: b@b.com | senha: 456</code>
+⏭ Depois
+🔑 chave (você aprova)
+⚡ automático
+⚠️ desligado (modo teste)
+🧰 <b>Painel · {}</b>
+💰 Hoje: <b>{}</b> ({} vendas)
+📅 30 dias: <b>{}</b> ({})
+📦 Produtos: {} · 👥 Clientes: {}
+💳 Pix: {}
+⏳ Assinatura até {}
+➕ Novo produto
+📦 Produtos
+🗂 Categorias
+🏷 Cupons
+📊 Relatórios
+👥 Clientes
+📢 Divulgar p/ clientes
+⚙️ Configurações
+📣 Grupos e propaganda
+⭐ Avaliações
+🖥 Central da Loja
+🛒 Ver loja
+➕ <b>Novo produto</b>
+Qual o <b>nome</b>?
+📝 Mande o texto que todo comprador vai receber:
+🔗 Mande o link que o comprador vai receber (ex.: https://drive.google.com/…):
+📎 Mande o arquivo que o comprador vai receber (PDF, ZIP, vídeo, áudio ou foto, até 50 MB):
+📦 <b>Produtos</b> ({})
+Toque pra editar:
+ un.
+📥 Mande os itens, <b>um por linha</b> (pode colar centenas de uma vez):
+💵 Novo preço:
+✏️ Novo nome:
+📝 Nova descrição (ou /apagar):
+📸 Mande a foto do produto:
+✏️ Mande o novo conteúdo (texto, link ou arquivo, conforme o tipo do produto):
+🗂 Escolha a categoria:
+Sem categoria
+➕ Nova categoria
+📦 Próximos itens (até 30):
+Estoque vazio.
+🧹 Apagar TODO o estoque não vendido deste produto?
+✅ Sim, apagar
+❌ Não
+🗑 Excluir este produto de vez?
+✅ Sim, excluir
+🗂 Nome da nova categoria:
+🏷 Mande: <code>CODIGO PORCENTAGEM [limite de usos]</code>
+👥 <b>Clientes</b>: {}
+💰 Saldo total em carteiras: {}
+🏆 <b>Top compradores</b>
+{}. {} (<code>{}</code>) · {} compras · {}
+Ninguém ainda.
+💰 Ajustar saldo de cliente
+🚫 Bloquear cliente
+Mande: <code>ID_DO_CLIENTE VALOR</code>
+Ex: <code>123456789 10</code> (soma) ou <code>123456789 -5</code> (tira)
+📢 Mande a mensagem (texto ou foto com legenda) que vai para TODOS os seus clientes:
+✏️ Novo nome da loja:
+👋 Nova mensagem de boas-vindas:
+💬 Seu @ do Telegram para suporte (ou /apagar):
+👇 <b>Cole o Access Token aqui</b> (eu apago a mensagem depois).
+🔑 <b>Pix por chave (aprovação manual)</b>
+Mande sua chave Pix: CPF, CNPJ, e-mail, celular (com +55) ou chave aleatória.
+O cliente paga direto na sua conta e toca em “Já paguei”. Você confere no banco e aprova com 1 toque; a entrega sai na hora.
+✅ ligada
+⛔ desligada
+📣 <b>Grupos e propaganda</b>
+Adicione @{} em grupos ou canais (em canal, como admin). Ele posta sua vitrine sozinho a cada <b>{}h</b> e publica as avaliações a partir de {}⭐.
+Nos grupos: /loja e /avaliacoes.
+📍 Tópico certo: dentro do tópico, um admin manda /aqui_propaganda, /aqui_provas ou /aqui_avaliacoes (em canal, poste o comando no canal). /destinos mostra como está.
+Propaganda: {}
+ · último post 
+<i>Ainda não estou em nenhum grupo.</i>
+🚀 Postar agora
+⛔ Desligar
+✅ Ligar
+⏱ Intervalo
+✍️ Texto da propaganda
+👀 Ver prévia
+➕ Adicionar em grupo
+📢 Adicionar em canal
+✅ Propaganda postada em {} de {} grupo(s)/canal(is).
+⏱ A cada quantas horas postar? (1 a 72)
+✍️ Mande o texto de abertura da propaganda (a lista de produtos e as estrelas entram sozinhas). /apagar volta ao padrão.
+ de 5 · 
+ no total
+nenhuma ainda
+⭐ <b>Avaliações</b>: {}
+Publico nos grupos a partir de <b>{}⭐</b>.
+Publicar 
+🖼 Mande a FOTO do banner (horizontal fica melhor, ex. 1280×640). Ela aparece no início da loja, nas propagandas e nas provas sociais.
+📝 Mande o texto do rodapé (até 300 caracteres). Ex.: “📲 Suporte @minhaloja · Entrega 24h · Garantia de 7 dias”. Ele vai no fim da loja, das entregas e das propagandas.
+📸 Mande a foto que vai virar o perfil do seu bot (quadrada fica melhor):
+🎁 Quantos % de cashback o cliente ganha em saldo a cada compra no Pix? (0 a 30, 0 desliga)
+🚫 Mande o ID do cliente pra bloquear/desbloquear (o ID aparece em 👥 Clientes):
+💵 Preço
+✏️ Nome
+📝 Descrição
+📸 Foto
+🗂 Categoria
+🙈 Ocultar
+👁 Mostrar
+📎 Trocar arquivo
+🔗 Trocar link
+📝 Editar texto
+📥 Adicionar estoque
+👁 Ver estoque
+🧹 Limpar estoque
+🗑 Excluir
+⬅️ Produtos
+📦 Estoque: <b>{}</b>
+não
+🛒 Vendidos: {}
+📸 Foto: {}{}
+🗂 <b>Categorias</b>
+Toque numa pra apagar. Pra colocar um produto numa categoria, abra o produto → 🗂 Categoria.
+🏷 <b>Cupons de desconto</b>
+Toque num cupom pra apagar.
+🗑 {} −{}% · {}{} usos
+➕ Novo cupom
+✅ ligado
+⚠️ desligado
+🔑 manual (você aprova)
+🧪 teste
+⚙️ <b>Configurações</b>
+🏪 Nome: {}
+👋 Boas-vindas: {}
+💬 Suporte: {}
+💳 Mercado Pago (automático): {}
+🔑 Chave Pix (manual): {}
+⚙️ Modo: {}
+👋 Boas-vindas
+🎁 Cashback: {}%
+📸 Foto do bot
+🖼 Trocar banner
+🖼 Banner da loja
+📝 Trocar rodapé
+📝 Rodapé
+🗑 Tirar banner
+🗑 Tirar rodapé
+🔄 Trocar token Mercado Pago
+💳 Ligar Pix (Mercado Pago)
+⛔ Desligar Pix
+🔑 Trocar chave Pix
+🔑 Pix por chave (manual)
+🗑 Tirar chave
+⚡ Usar automático (Mercado Pago)
+🔑 Usar manual (chave)
+{}. {} · {} un. · {}
+📊 <b>Relatório</b>
+7 dias: <b>{}</b> ({})
+30 dias: <b>{}</b> ({}) · ticket médio {}
+Total: <b>{}</b> ({})
+🏆 <b>Mais vendidos (30d)</b>
+🕒 <b>Últimas vendas</b>
+Seu painel completo no navegador: vendas, produtos, estoque, fotos, clientes, cupons, grupos, avaliações e configurações.
+🔁 Renovar agora
+⏰ Sua loja {}vence em <b>{} dia(s)</b> ({}). Renove pra não pausar as vendas.
+⛔ Sua loja pausou: a assinatura venceu. Renove e ela volta na hora, com produtos, estoque e clientes intactos.
+⚠️ Estoque baixo: {}
+☀️ <b>Resumo das últimas 24h</b>
+💰 {} em {} venda(s){}
+📊 Relatório
+eu libero sua loja
+eu entrego
+⏰ Seu Pix de <b>{}</b> ({}) ainda está esperando. Ele vale por mais alguns minutos: pague e {} na hora ⚡
+⚠️ Em canal eu preciso ser ADMIN pra postar.
+📣 Entrei em <b>{}</b> ({}).
+Vou postar propaganda automática e as avaliações boas lá.{}
+⚡ Pague no Pix e receba na hora, 24h
+🛍 Vitrine com carrinho · 🏷 cupons · 💰 saldo e cashback
+ 🔥 últimas
+{} <b>{}</b> ({} avaliações)
+ · {}+ vendas
+🛍 Comprar agora
+🤖 <b>Tenha sua própria loja automática no Telegram</b>
+Pronta em 2 minutos, vendendo 24h sem você precisar responder ninguém.
+<b>💸 Receba do seu jeito</b> (o dinheiro cai direto na SUA conta)
+⚡ Pix automático pelo Mercado Pago: confirma e entrega sozinho
+🔑 Pix na sua chave (CPF, e-mail, celular): você aprova com 1 toque
+<b>🛍 Pro seu cliente</b>
+📦 Entrega na hora de contas, códigos, gift cards, cursos e links
+🛒 Vitrine em app com busca, categorias e carrinho
+🏷 Cupons · 💰 saldo e cashback · ❤️ favoritos · ⭐ avaliações
+<b>🧠 Pra você</b>
+🖥 Central da Loja no navegador + /painel no bot
+📣 Propaganda automática nos seus grupos e canais
+📢 Mensagem pra todos os clientes · 📊 relatórios e alerta de estoque
+🔒 Antifraude e tokens criptografados
+A partir de <b>{}/mês</b>{}
+🏪 {} lojas já vendendo
+{} {} ({} avaliações)
+🎁 Testar grátis
+⏳ Últimas unidades!
+📈 {} vendidos nos últimos 7 dias
+🔥 <b>OFERTA DO DIA · NEXUS</b>
+💰 Por apenas <b>{}</b>
+🏪 Loja: {}{}
+🚀 Quero ter minha loja
+{} <b>{}</b>{} · {} venda{}
+🏆 <b>RANKING DA SEMANA · NEXUS</b>
+As lojas que mais venderam nos últimos 7 dias:
+👏 Parabéns, lojistas! Quer aparecer aqui? Crie a sua loja.
+já somados na sua loja
+pra usar quando criar sua loja (fale com o suporte)
+🎉 <b>Você ganhou o sorteio da semana do NEXUS!</b>
+🎁 Prêmio: <b>{} dias grátis</b> {}.
+Obrigado por indicar! 💛
+Somado na loja.
+Sem loja ainda: prêmio guardado.
+🎁 Sorteio semanal: {} ({}) ganhou {} dias. {}
+🎉 Ganhador(a) desta semana: <b>{}</b> com {} indicação{}! Levou <b>{} dias grátis</b>.
+🎟 {} chance{} participaram.
+🎁 <b>SORTEIO SEMANAL · NEXUS</b>
+{}🔁 <b>Nova rodada começou!</b>
+Cada amigo que entrar no grupo ou no bot pelo seu link = <b>1 chance</b>. Quanto mais indicar, mais chances.
+🏆 Prêmio: <b>{} dias grátis</b> na sua loja
+📅 Sorteio todo domingo às 18h
+👇 Pegue seu link em <b>🤝 Indique e ganhe</b>
+🤝 Pegar meu link
+📜 Regras
+💡 <b>DICA DO DIA</b>
+Produto com <b>foto</b> vende até 3x mais. Abra o 🧰 Painel do dono e coloque uma 📸 Foto em cada produto.
+🚀 <b>VOCÊ SABIA?</b>
+Com o NEXUS BOT sua loja vende <b>24h no Pix</b>, até enquanto você dorme. O cliente paga e recebe sozinho.
+📣 <b>DICA DO DIA</b>
+Coloque seu bot em grupos e ligue a <b>propaganda automática</b>: ele divulga sua vitrine sozinho, várias vezes por dia.
+🤝 <b>GANHE DIAS GRÁTIS</b>
+Cada pessoa que entra pelo seu link vale <b>1 chance no sorteio de domingo</b> e ainda te dá dias grátis quando assina.
+💠 <b>COMPRE SEM MEDO</b>
+Aqui o pagamento é pelo bot: Pix gerado na hora, entrega automática e suporte se algo der errado.
+🏷 <b>DICA DO DIA</b>
+Crie um <b>cupom de desconto</b> na sua loja e divulgue no grupo. Cupom com prazo curto faz o cliente decidir rápido.
+📊 <b>NOVIDADE</b>
+Na 🖥 Central da Loja agora dá pra <b>baixar suas vendas em planilha</b> com um toque: ⬇️ Baixar planilha.
+📘 Ver tutorial
+🚀 Criar minha loja grátis
+👑 <i>NEXUS BOT · sua loja automática no Telegram</i>
+⚡ <b>CUPOM RELÂMPAGO · NEXUS</b> ⚡
+🔥 <b>{}% OFF</b> em qualquer plano do NEXUS BOT
+🏷 Cupom: <code>{}</code>
+⏳ Vale só até <b>{}</b> ({}h)
+👥 Só <b>{} usos</b>, quem chegar primeiro leva
+👇 Toque, escolha o plano e use o cupom
+💎 Usar cupom agora
+Faltam o AppID e a Senha da API Shopee.
+ mil
+🔥 <b>ACHADINHO NEXUS</b>
+❌ De <s>{}</s>
+✅ Por <b>{}</b>  <b>(-{}%)</b>
+💰 Por <b>{}</b>
+ · 📦 {} vendidos
+<i>⚠️ Preço e estoque podem mudar a qualquer momento.</i>
+🛒 Comprar na Shopee
+🚀 Crie sua loja no Telegram
+Grupo NEXUS não encontrado.
+Esse produto já foi postado.
+Falha ao postar
+🤝 <b>Quer ser Parceiro NEXUS?</b>
+Seu bot divulga o <b>Grupo NEXUS</b> e a plataforma nos seus grupos, no máximo <b>2x por dia</b>, sem atrapalhar a propaganda da sua loja.
+Você pode mudar isso quando quiser.
+✅ Sim, quero
+❌ Não, obrigado
+Primeiro conecte o bot da sua loja 🙂
+📢 A Divulgação NEXUS está pausada no momento. Volte em breve!
+✅ Ativa até <b>{}</b>. Pagando agora, soma mais {} dias.
+📢 <b>Divulgação automática no NEXUS</b>
+O NEXUS BOT posta a propaganda da sua loja (produtos, preços e avaliações) no tópico <b>📢 Divulgação</b> do grupo oficial, <b>2x por dia</b>, sozinho.
+💸 <b>{}</b> por {} dias · Pix, libera na hora
+💸 {} por {}
+Divulgação NEXUS ({} dias)
+⚙️ Pagamentos abrem em instantes. Tenta de novo daqui a pouco!
+Vale 30 minutos. Assim que pagar, eu ativo sozinho ⚡
+✅ <b>Divulgação NEXUS ativada!</b>
+Sua loja aparece no tópico 📢 Divulgação 2x por dia até <b>{}</b>. A primeira sai em instantes 🚀
+👥 Ver o grupo
+📢 <b>Divulgação NEXUS paga</b>
+{} · {} · até {}
+⏳ Sua <b>Divulgação NEXUS</b> vence em {}. Renove por {} e continue aparecendo 2x por dia no grupo.
+📢 <b>LOJA PARCEIRA NEXUS</b>
+👑 <b>GRUPO NEXUS</b> · lojas automáticas no Telegram
+🛍 Ofertas diárias, lojas verificadas e suporte
+🤖 Crie sua própria loja: Pix automático e entrega na hora, 24h
+🎁 Teste grátis
+<i>🤝 Indicação de {}</i>
+👥 Entrar no Grupo NEXUS
+ · comprou <i>{}</i>
+{} <b>Nova avaliação</b>
+⭐ <b>Como foi sua compra?</b>
+Sua avaliação ajuda muito a loja:
+📚 Tutoriais
+💬 Bate-papo
+📢 Divulgação
+👑 Bem-vindo(a) ao <b>NEXUS</b>, {}!
+Aqui você compra e vende no Pix com entrega automática, 24h.
+📚 Novo por aqui? Comece pelos <b>Tutoriais</b>
+📜 Leia as <b>Regras</b> antes de comprar
+💬 Converse à vontade no <b>Bate-papo</b>
+ min
+⏳ {}, aqui é 1 divulgação a cada 2h. Você pode postar de novo em {}.
+🚀 Quer divulgar no automático? Crie sua loja no NEXUS.
+🚫 {}, links e divulgação só no tópico <b>📢 Divulgação</b>.
+📢 Ir para Divulgação
+🛒 <b>Pra comprar é simples:</b> abra a loja, escolha o produto e pague o Pix. A entrega chega sozinha no seu privado.
+📘 Tutorial: como comprar
+💠 <b>Pix:</b> copie o código que o bot gerou e cole no app do banco em Pix copia e cola. Pagou e não chegou em 1 minuto? Toque em 🔄 Já paguei.
+📘 Tutorial: pagando com Pix
+🚀 <b>Quer vender também?</b> Crie sua loja automática em 1 minuto, com teste grátis.
+📘 Tutorial: crie sua loja
+📜 Produtos digitais entregues na hora não têm devolução. Defeito? Chame o vendedor em até 24h com print, que ele troca.
+📜 Ver regras
+💬 Suporte NEXUS: @{}
+⛔ Só administradores do grupo podem escolher onde o bot posta.
+📣 Propagandas
+🛍 Provas sociais (compras com @ do cliente)
+<b>neste tópico</b>
+neste canal
+neste grupo
+✅ {} vão ser postadas {}.
+🔕 {} desligadas aqui.
+tópico #
+📍 <b>Onde o bot posta aqui</b>
+Pra mudar, mande <b>dentro do tópico</b> que quiser:
+Pra desligar: /parar_propaganda · /parar_provas · /parar_avaliacoes
+⭐ <b>{}</b> de 5 · {} avaliações
+Ainda sem avaliações.
+Loja não encontrada
+Loja temporariamente indisponível
+Abra a loja pelo Telegram 🙂
+Calma! Muitas ações seguidas. Tente em alguns segundos.
+Acesso bloqueado pela loja.
+Cupom inválido ou esgotado
+Carrinho vazio
+Produto indisponível
+Só temos {} de {}
+Saldo insuficiente
+Pagamentos desta loja em configuração. Volte em instantes!
+Muitos Pix em aberto. Pague um deles ou aguarde 15 min.
+Não consegui gerar o Pix agora. Tente de novo.
+Valor inválido (R$1 a R$5.000)
+Indisponível
+Muitos Pix em aberto. Aguarde 15 min.
+Não consegui gerar o Pix agora.
+Pedido não encontrado
+Compra não encontrada
+Você já avaliou essa compra
+Ação inválida
+{} <b>Nova avaliação</b> de {}{}
+🎁 Você ganhou <b>{}</b> de cashback no seu saldo!
+🔗 Abrir {}
+❌ Esse pedido foi {}.
+Esse pedido já está {}.
+✅ Aprovado e entregue: {} de {}
+😕 O Telegram não aceitou essa foto: {}
+ · cupom {}
+📦 Estoque restante: {}
+{} · {} · {} un.
+{} (grupo) {}
+{} (canal) {}
+{} · último post {}
+{} de 5 · {} no total
+Publicar {}⭐+
+✅ Publicar {}⭐+
+• {} — <b>{}</b> 🔥 últimas
+{} 📣 Propagandas: {}
+{} 🛍 Provas sociais (compras com @ do cliente): {}
+{} ⭐ Avaliações: {}
+tópico #{}
+desligado
+geral
+canal
+grupo
+expirado
+recusado
+pendente
+pago
+cancelado
+saldo
+nova
+renovada
+Mensal
+Trimestral
+Semestral
+Anual
+Cortesia
+⭐ Pagar {} Stars (US$ {})
+ou {} no Pix (Brasil)
+⭐ {} Telegram Stars
+NEXUS · Plano {}
+{} dias de loja ativa no NEXUS BOT. Pagamento com Telegram Stars, libera na hora.
+⭐ Pagamento com Telegram Stars indisponível para este plano.
+⛔ Você tem muitos pagamentos em aberto. Aguarde 15 minutos.
+😕 Não consegui criar a fatura em Stars agora. Tenta de novo em 1 minuto.
+⭐ Toque em <b>Pagar</b> na fatura acima. Assim que o Telegram confirmar, eu libero sua loja na hora ⚡
+Esse pedido expirou ou já foi pago. Gere um novo em 💎 Planos.
+⚠️ Recebi seu pagamento em Stars, mas esse pedido já tinha sido resolvido. O suporte vai conferir e devolver se for o caso.
+🇺🇸 Agora mande a versão em <b>INGLÊS</b> do aviso (ou /pular para mandar só em português).
+🇪🇸 Agora a versão em <b>ESPANHOL</b> (ou /pular: quem usa espanhol recebe a versão em inglês).
+✅ Publicações do NEXUS só em português.
+✅ Publicações do NEXUS em português + inglês.
+Pagamento Stars não encontrado.
+✅ Estornado. Atenção: os dias da loja não são removidos automaticamente.
+agora
+📦 Em estoque: {}
+📦 Disponível
+📦 ❌ Esgotado
+🗂 Sem categoria
+💸 Ativar por {}
+— {} · comprou <i>{}</i>
+Carregando…
+⚡ Pix instantâneo
+🤖 Entrega automática
+🔒 Pagamento verificado
+🛍 Loja
+❤️ Favoritos
+🧾 Compras
+👤 Conta
+0 itens
+Ver carrinho →
+Falha de conexão
+Erro
+{} itens · {}
+{} item · {}
+Abra esta loja pelo botão dentro do Telegram 🙂
+🎁 {}% cashback
+{} · {} avaliações
+🔥 últimas {}
+✓ No carrinho ({})
++ Adicionar
+Esgotado
+Só temos {} em estoque
+Entrega automática logo após o pagamento.
+♾️ Disponível{}
+📦 Em estoque: {}
+ · {} vendidos
++ Adicionar ao carrinho
+⚡ Comprar agora
+🔎 Buscar produto…
+Tudo
+⭐ O que dizem os clientes
+🔒 Pagamento verificado pelo Mercado Pago · dados protegidos
+Toque no 🤍 dos produtos pra salvar aqui.
+Nenhum produto encontrado.
+Cupom de desconto
+🛒 Seu carrinho
+{} cada
+Aplicar
+Cupom {}
+⚡ Pagar {} no Pix
+💰 Pagar com saldo ({})
+🔒 Entrega automática no chat e aqui no app
+Gerando…
+Tentar de novo
+✅ Código Pix copiado!
+Segure o código pra copiar
+📋 Copiar Pix copia e cola
+💰 Recarga de {}
+⚡ Pague {}
+🧪 Modo teste (só o dono vê). Ligue o Pix no /painel.
+✅ Simular pagamento
+Aguardando pagamento · expira em 
+⏳ Vendedor avisado, aguardando confirmação
+✅ Avisamos o vendedor!
+✅ Já paguei, avisar vendedor
+🔑 Pix direto para a chave do vendedor. Ele confere e libera; a entrega aparece aqui.
+🔒 Confirmado direto com o Mercado Pago. Não feche se quiser ver a entrega aqui.
+✅ Saldo creditado!
+Pagamento aprovado!
+Seu pedido também foi enviado no chat do bot.
+Copiado!
+Copiar
+Continuar comprando
+Conte como foi (opcional)
+Avalie sua compra
+Escolha as estrelas
+💚 Obrigado pela avaliação!
+Enviar avaliação
+Você ainda não comprou aqui.
+⭐ Avaliar
+Outro valor (R$)
+Olá, {}
+Seu saldo nesta loja. Recarregue e compre com 1 toque.
+Recarregar
+💬 Falar com o suporte
+📤 Indicar a loja pra um amigo
+🧰 Você é o dono
+Gerencie tudo pelo /painel no chat do bot.{}
+ ⚠️ Pix desligado: ligue em ⚙️ Configurações.
+Valor inválido
+Loja não encontrada
+Loja temporariamente indisponível
+Abra a loja pelo Telegram 🙂
+Calma! Muitas ações seguidas. Tente em alguns segundos.
+Acesso bloqueado pela loja.
+Cupom inválido ou esgotado
+Carrinho vazio
+Produto indisponível
+Só temos {} de {}
+Saldo insuficiente
+Pagamentos desta loja em configuração. Volte em instantes!
+Muitos Pix em aberto. Pague um deles ou aguarde 15 min.
+Não consegui gerar o Pix agora. Tente de novo.
+Valor inválido (R$1 a R$5.000)
+Indisponível
+Muitos Pix em aberto. Aguarde 15 min.
+Não consegui gerar o Pix agora.
+Pedido não encontrado
+Compra não encontrada
+Você já avaliou essa compra
+Ação inválida
+📦 Em estoque: {} · {} vendidos
