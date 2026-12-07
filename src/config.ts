@@ -28,6 +28,14 @@ export const EDITABLE_SETTINGS = {
   menuIntro: "cfg_menu_intro",
 } as const;
 
+/** Limpa valores colados com espaços, quebras de linha, aspas ou prefixo "psql". */
+export function cleanSecret(v: string | undefined): string {
+  if (!v) return "";
+  let s = v.trim().replace(/^psql\s+/i, "");
+  s = s.replace(/^['"]|['"]$/g, "");
+  return s.replace(/\s+/g, "");
+}
+
 export function loadConfig(env: NodeJS.ProcessEnv = process.env): Config {
   const need = (k: string) => {
     const v = env[k];
@@ -35,9 +43,9 @@ export function loadConfig(env: NodeJS.ProcessEnv = process.env): Config {
     return v;
   };
   return {
-    databaseUrl: need("DATABASE_URL"),
+    databaseUrl: cleanSecret(need("DATABASE_URL")),
     encryptionKey: need("ENCRYPTION_KEY"),
-    platformMpAccessToken: need("PLATFORM_MP_ACCESS_TOKEN"),
+    platformMpAccessToken: cleanSecret(need("PLATFORM_MP_ACCESS_TOKEN")),
     platformMpWebhookSecret: (env.PLATFORM_MP_WEBHOOK_SECRET || "").trim(), // opcional: sem ele o webhook recusa tudo e os planos são confirmados pela consulta periódica
     publicUrl: (env.PUBLIC_URL || env.RENDER_EXTERNAL_URL || need("PUBLIC_URL")).replace(/\/+$/, ""),
     ownerPhone: onlyDigits(need("OWNER_PHONE")),
